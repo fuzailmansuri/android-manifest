@@ -19,5 +19,5 @@
 
     <!-- Nothing Camera & Dolby -->
     <project path="vendor/nothing/camera" name="vendor_nothing_camera" remote="fuzailmansuri" revision="sixteen-qpr2" />
-    <project path="hardware/dolby" name="hardware_dolby" remote="fuzailmansuri" revision="lunaris" />
+    <project path="vendor/dolby" name="vendor_dolby" remote="fuzailmansuri" revision="sixteen-qpr2" />
 </manifest>
