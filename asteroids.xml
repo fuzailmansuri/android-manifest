@@ -4,6 +4,8 @@
             fetch="https://github.com/fuzailmansuri/"
             sync-c="true"
             sync-tags="false" />
+    <remote name="nulldebris"
+            fetch="https://github.com/NullDebris/" />
 
     <!-- Device / Kernel / Vendor / Hardware (Nothing Phone (3a) - asteroids) -->
     <project path="device/nothing/asteroids" name="android_device_nothing_asteroids" remote="fuzailmansuri" revision="lineage-24.0" />
@@ -12,4 +14,6 @@
     <project path="kernel/nothing/sm7635-devicetrees" name="android_kernel_nothing_sm7635-devicetrees" remote="fuzailmansuri" revision="seventeen" />
     <project path="vendor/nothing/asteroids" name="proprietary_vendor_nothing_asteroids" remote="fuzailmansuri" revision="lineage-24.0" />
     <project path="hardware/nothing" name="android_hardware_nothing" remote="fuzailmansuri" revision="lineage-24.0" />
+    <project path="packages/apps/ParanoidGlyph" name="packages_apps_ParanoidGlyph" remote="nulldebris" revision="lineage-23.1" />
+    <project path="packages/apps/GlyphAdapter" name="packages_apps_GlyphAdapter" remote="nulldebris" revision="15" />
 </manifest>
